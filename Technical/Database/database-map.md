@@ -1,2 +1,0 @@
-- [[graphql]]
-- [[SQL Map|SQL]]

@@ -1,0 +1,4 @@
+- [[operation-map|Operation]]
+- [[algorithms|Algorithms]]
+- [[data-structure|Data structure]]
+- [[technical/computer-fundamental/concept/concept|Concept]]

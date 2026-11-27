@@ -1,6 +1,0 @@
-- [[docker|Docker]]
-- [[Technical/DevOps/kubernetes/kubernetes|kubernetes]]
-- [[Azure]]
-- [[AWS]]
-- [[Web server]]
-- [[gitops]]

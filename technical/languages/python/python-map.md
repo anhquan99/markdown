@@ -1,0 +1,1 @@
+- [[python-fundamental|Python fundamental]]

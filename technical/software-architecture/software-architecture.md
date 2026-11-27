@@ -1,0 +1,6 @@
+- [[mvc|MVC]]
+- [[client-server|Client-Server]]
+-  [[peer-to-peer|Peer-to-peer]]
+- [[master-slave|Master-slave]]
+- [[microservice|Microservice]]
+- [[clean-architecture|Clean Architecture]]

@@ -1,0 +1,4 @@
+- [[clean-code|Clean code]]
+- [[software-development-principle|Software development principle]]
+- [[oop|OOP]]
+- [[object-oriented-analysis-and-design|Object Oriented Analysis and Design]]

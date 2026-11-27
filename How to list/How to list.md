@@ -1,4 +1,0 @@
-- [[How to read a book]]
-- [[How to take note]]
-- [[mind-map]]
-- [[How to SQ3R]]

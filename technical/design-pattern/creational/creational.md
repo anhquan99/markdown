@@ -1,0 +1,5 @@
+- [Abstract Factory](abstract-factory.md)
+- [[builder]]
+- [[factory-method|Factory method]]
+- [[prototype|Prototype]]
+- [[singleton|Singleton]]

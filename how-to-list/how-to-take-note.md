@@ -1,0 +1,7 @@
+- **Split the note into 2 parts**
+	- Note the important information in the book or something else.
+	- Note for your own idea. (Question, agree or disagree, ...)
+- **For meeting**:
+	- Before meeting note down your question, note for meeting.
+	- Note the important information while meeting.
+	- Note your idea or question for later, finally note down all your answer for the question before.

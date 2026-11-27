@@ -1,3 +1,0 @@
-- [[books]]
-- [[How to list]]
-- [[Technical]]

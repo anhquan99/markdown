@@ -1,7 +1,0 @@
-- [[adapter]]
-- [[Bridge]]
-- [[composite]]
-- [[Decorator]]
-- [[Facade]]
-- [[Flyweight]]
-- [[Proxy]]

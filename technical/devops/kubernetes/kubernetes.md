@@ -1,0 +1,21 @@
+# Kubernetes
+- [[kubectl]]
+- [[technical/devops/kubernetes/fundamentals/kubernetes|Kubernetes fundamentals]]
+- [[technical/devops/kubernetes/fundamentals/network|network]]
+- [[object]]
+- [[resource-definition]]
+- [[technical/devops/kubernetes/fundamentals/volumes|volumes]]
+# Notes
+- Ingress controller
+- Type of services
+	- Load balancer: 
+		- Provides public IP 
+		- Pros: Simple setup
+		- Cons: Cost
+- Dev:
+	- Constraint resource
+	- Graceful shutdown
+	- Fast startup
+	- Expose service load balancer: `sessionAffinity`
+	- Optimize docker image
+	- Logs service push to `stdout`
